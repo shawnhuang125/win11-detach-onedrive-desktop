@@ -1,7 +1,9 @@
-# win11-detach-onedrive-desktop
+# Win11-detach-onedrive-desktop
 Guide and PowerShell scripts to unlink OneDrive Known Folder Move (KFM), restore local Desktop paths via Registry, and fix missing desktop.ini icons on Windows 11.
 - This is shawn there! today i reset my windows on my laptop. And when i finally made it, the onedrive synchronization always redirect to my Desktop path `C:\Users\s0909\OneDrive\Desktop`.
 - Therefore, I decided to create this repository to memorize that how i fix it.
+<img width="915" height="127" alt="image" src="https://github.com/user-attachments/assets/10906f9d-4bf0-40dc-b38b-511664f2869a" />
+
 
 ### Step 1: To cancel the onedrive Synchronization
 - you can see the onedirve sync icon is on the right side of your task bar.

@@ -11,3 +11,6 @@
 - click the pause syncing button to cancel the synchronization
 - Right-click the onedrive sync icon. And just click the pause syncing button.
 <img width="373" height="684" alt="image" src="https://github.com/user-attachments/assets/75ea4b3c-5c67-478f-b86a-6d41360b530b" />
+
+- When you click the pause syncing button, it will show you the fuction you can choose. And click the `Quit Onedrive`.
+<img width="210" height="181" alt="image" src="https://github.com/user-attachments/assets/48cd5679-571b-42bc-8450-adc3666aff13" />

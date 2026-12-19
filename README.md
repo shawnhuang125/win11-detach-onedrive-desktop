@@ -54,6 +54,7 @@ C:\Users\[your user name]\Desktop
 - To search `powershell` using widnows search and click `Run as Admistrator.`
 <img width="845" height="742" alt="image" src="https://github.com/user-attachments/assets/2ec28e97-1243-494d-958d-416f27933146" />
 - To insert the command below:
+
 ```
 $ini = "$env:USERPROFILE\Desktop\desktop.ini"
 @"
@@ -64,12 +65,15 @@ IconResource=%SystemRoot%\system32\imageres.dll,-183
 attrib +s +h $ini
 attrib +r "$env:USERPROFILE\Desktop"
 ```
+
 - if no error return it means that it works.
 - And insert the command below to refresh the cache of explore force.
+
 ```
 ie4uinit.exe -show
 Stop-Process -Name explorer -Force
 ```
+
 - In the end you can open your explore application on taskbar.
 - Click the quick link icon of desktop on left side of your explore windows.
 - You will see when you enter the the quick link icon of desktop is redirect to `C:\\Users\[your user name]\Desktop`.

@@ -43,6 +43,7 @@
 - To go to the path of `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders`
 - You can see the desktop on the right and click it twice to edit the link of it.
 <img width="827" height="743" alt="image" src="https://github.com/user-attachments/assets/a7993cda-65a6-4268-a3d1-113a912d4438" />
+
 - To insert
 ```
 C:\Users\[your user name]\Desktop

@@ -14,3 +14,9 @@
 
 - When you click the pause syncing button, it will show you the fuction you can choose. And click the `Quit Onedrive`.
 <img width="210" height="181" alt="image" src="https://github.com/user-attachments/assets/48cd5679-571b-42bc-8450-adc3666aff13" />
+
+- click the Quit Onedrive button again!
+<img width="441" height="247" alt="image" src="https://github.com/user-attachments/assets/a686c165-f049-4bbf-a8f1-e41df33d5144" />
+- You can see the icon is disapear now. it means that onedrive synchronization is paused seccessfully!
+<img width="378" height="41" alt="image" src="https://github.com/user-attachments/assets/c9088565-c332-4f87-ac0a-d2502af0a7ec" />
+
